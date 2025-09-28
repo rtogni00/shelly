@@ -1,6 +1,6 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -pedantic -std=c17 -D_GNU_SOURCE
-SRC = shelly.c
+SRC = shelly.c file_loc.c
 TARGET = shelly
 
 all:
