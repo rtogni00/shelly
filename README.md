@@ -70,4 +70,4 @@ check before the function call.
 
 Sticking to the DRY principle, I used a single resource collection point. In
 order to be able to use it extensively, I initialized the arrays to `NULL`
-(since `free(NULL)`) is safe.
+(since `free(NULL)` is safe).
